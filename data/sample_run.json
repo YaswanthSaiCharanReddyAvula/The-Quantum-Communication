@@ -1,0 +1,18 @@
+{
+  "num_qubits": 500,
+  "eve_present": false,
+  "alice_bases": ["Z", "X", "Z", "X", "Z", "X", "Z", "X", "Z", "X"],
+  "alice_bits": [1, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+  "bob_bases": ["Z", "X", "Z", "X", "Z", "X", "Z", "X", "Z", "X"],
+  "bob_bits": [1, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+  "eve_bases": null,
+  "eve_bits": null,
+  "raw_key_length": 250,
+  "final_key_length": 125,
+  "qber": 0.0,
+  "key_rate": 0.5,
+  "final_key": [1, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+  "timestamp": "2024-01-01T12:00:00Z",
+  "protocol_version": "BB84",
+  "notes": "Sample run with no eavesdropping - perfect key generation"
+}
